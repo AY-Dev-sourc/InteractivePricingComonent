@@ -1,0 +1,30 @@
+:root{
+    --FullSliderBar: hsl(174, 77%, 80%);
+    --SliderBackground: hsl(174, 86%, 45%);
+    --DiscountBackground: hsl(14, 92%, 95%);
+    --DiscountText: hsl(15, 100%, 70%);
+    --CTAText: hsl(226, 100%, 87%);
+    --PricingComponentBackground: hsl(0, 0%, 100%);
+    --MainBackground: hsl(230, 100%, 99%);
+    --EmptySliderBar: hsl(224, 65%, 95%);
+    --ToggleBackground: hsl(223, 50%, 87%);
+    --Text: hsl(225, 20%, 60%);
+    --Text-CTABackground: hsl(227, 35%, 25%);
+}
+/* slider active */
+.slider input[type="range"]:hover::-moz-range-thumb,
+.slider input[type="range"]:hover::-webkit-slider-thumb{
+    background-color: hsl(174, 80%, 35%);
+} 
+
+/* toggle active */
+.toggle label:hover {
+    background-color: var(--SliderBackground);
+}
+.toggle input[type="checkbox"]:checked + label::before {
+    transform: translateX(2em);
+}
+/* button active */
+.description button:hover{
+    color: var(--PricingComponentBackground);
+}

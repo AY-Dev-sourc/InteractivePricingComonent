@@ -1,0 +1,165 @@
+:root{
+    --FullSliderBar: hsl(174, 77%, 80%);
+    --SliderBackground: hsl(174, 86%, 45%);
+    --DiscountBackground: hsl(14, 92%, 95%);
+    --DiscountText: hsl(15, 100%, 70%);
+    --CTAText: hsl(226, 100%, 87%);
+    --PricingComponentBackground: hsl(0, 0%, 100%);
+    --MainBackground: hsl(230, 100%, 99%);
+    --EmptySliderBar: hsl(224, 65%, 95%);
+    --ToggleBackground: hsl(223, 50%, 87%);
+    --Text: hsl(225, 20%, 60%);
+    --Text-CTABackground: hsl(227, 35%, 25%);
+    /* Weights */
+    --Weight600: 600;
+    --Weight800: 800;
+}
+body{
+    background-color: var(--MainBackground);
+}
+.container{
+    position: relative;
+}
+.header{
+    background-color: var(--EmptySliderBar);
+    border-bottom-left-radius: 8em;
+    background-image: url(../assets/images/pattern-circles.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.card{
+    background-color: var(--PricingComponentBackground);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-20%);
+    width: 90%;
+    height: 50%;
+    border-radius: 1em;
+}
+/* font-style */
+.intro h1{
+    font-weight: var(--Weight800);
+    font-size: 1.2rem;
+    color: var(--Text-CTABackground);
+}
+.intro div p{
+    font-weight: var(--Weight600);
+    font-size: 0.8rem;
+    color: var(--Text);
+}
+.price p, .grid p{
+    font-weight: var(--Weight600);
+    font-size: 0.9rem;
+    color: var(--Text);
+}
+.price p:nth-child(1){
+    color: var(--Text-CTABackground);
+    font-size: 2.2rem;
+}
+.billing-toggle label{
+    font-weight: var(--Weight600);
+    font-size: 0.8rem;
+}
+.billing-toggle p{
+    background: var(--DiscountBackground);
+    color: var(--DiscountText);
+    font-size: 0.8rem;
+    padding: 0 0.4em;
+    border-radius: 6px;
+    padding: 0 5px;
+}
+.line{
+    width: 100%;
+    height: 1px;
+    background-color: var(--Text);
+}
+.description nav ul li{
+    font-size: 0.8rem;
+    margin: 1em;
+}
+/* Card style */
+.pages{
+    text-align: center;
+}
+.price{
+    text-align: center;
+}
+.description{
+    text-align: center;
+}
+.description nav ul{
+    list-style-image: url('../assets/images/icon-check.svg');
+    list-style-position: inside;
+}
+.description button{
+    background-color: var(--Text-CTABackground);
+    color: var(--CTAText);
+    outline: none;
+    border: none;
+    padding: 0.7em 2em;
+    border-radius: 1em;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+/* slider style */
+.slider{
+    width: 100%;
+}
+.slider input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 10px;
+    border-radius: 5px;
+    background: var(--EmptySliderBar);
+}
+.slider input[type="range"]::-moz-range-thumb,
+.slider input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 30px;
+    height: 30px;
+    background: var(--SliderBackground) url('../assets/images/icon-slider.svg') no-repeat center;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0px 5px 15px var(--SliderBackground);
+}
+
+/* toggle style */
+.toggle input[type="checkbox"] {
+    display: none;
+}
+
+.toggle label {
+    width: 4em;
+    height: 2em;
+    background-color: var(--ToggleBackground);
+    border-radius: 1em;
+    display: block;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.toggle label::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 1.4em;
+    height: 1.4em;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+@media screen and (min-width:60em) {
+    .card{
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-20%);
+        width: 40%;
+    }
+}
